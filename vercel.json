@@ -1,0 +1,1 @@
+{"rewrites":[{"source":"/(.*)","destination":"https://mingala-recap.go.altare.global/$1"}]}
